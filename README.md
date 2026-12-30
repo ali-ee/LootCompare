@@ -36,6 +36,13 @@ Requires POE2Fixer 438 or later for the best results; older versions fall back t
 Hover an item or a passive. The window opens beside the game's tooltip, never over it, on the side you choose.
 Press the toggle key (settings) to hide or show it.
 
+## Performance
+
+- Compares are near-instant: about 5 ms per slot (about 10 ms for an item that fits two slots).
+- Your character is rebuilt in Path of Building in under a second (0.6 to 0.9 s) after you change gear, passives or
+  gems. Path of Building starts in about 2 seconds.
+- Path of Building runs as a separate background process and uses about 480 MB of RAM; the plugin itself very little.
+
 ## Settings
 
 | Setting | What it does |
@@ -56,7 +63,9 @@ what Path of Building cannot model. The closed **Diagnostics** card is for repor
 - Items on the ground are left out (drops are almost always unidentified).
 - Weapons are compared against one weapon set only (the active one by default).
 - Mods and passives Path of Building does not know are left out; the window says how many.
-- The numbers are Path of Building's, with its default configuration: they are a guide, not the game's own values.
+- Calculations use Path of Building's default configuration (no enemy, buff or condition settings); only the
+  campaign resistance penalty is set by you (Campaign).
+- The numbers are Path of Building's: a guide, not the game's own values.
 
 ## Build
 
