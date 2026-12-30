@@ -1,0 +1,29 @@
+# Build output (Visual Studio / MSBuild)
+x64/
+Release/
+Debug/
+bin/
+obj/
+.vs/
+*.user
+*.aps
+*.ipch
+*.VC.db
+
+# Tests: build outputs and logs
+tests/out/
+*.log
+__pycache__/
+
+# LuaJIT build outputs (also in third_party/LuaJIT's own .gitignore)
+third_party/LuaJIT/src/*.exe
+third_party/LuaJIT/src/*.dll
+third_party/LuaJIT/src/*.lib
+third_party/LuaJIT/src/*.exp
+third_party/LuaJIT/src/*.obj
+third_party/LuaJIT/src/*.pdb
+
+# Runtime files that live only in the POEFixer install
+settings.json
+logs/
+pob/

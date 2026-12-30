@@ -1,0 +1,204 @@
+dump_20261229_173858.txt
+30
+[2] BodyArmour1 boxes=2x3 items=0
+  (raw read)
+  ITEM slot=(0,0) size=2x3 stack=0
+    path=Metadata/Items/Armours/BodyArmours/FourBodyDexInt7
+    base=Scoundrel Jacket | unique/rare name=Apocalypse Coat
+    summary valid=1 rarity=2 ilvl=54 reqlvl=45 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD E explicit gen=2 id=StunThreshold2 hash32=0x2d671359 statkey=stun_threshold_+ v0=13 v1=0 affix="of Reinforced Skin"
+    MOD E explicit gen=2 id=ReducedLocalAttributeRequirements4 hash32=0xe63d83d6 statkey=local_attribute_requirements_+% v0=-30 v1=0 affix="of the Skilled"
+    MOD E explicit gen=1 id=IncreasedSpirit1 hash32=0xc2a2a349 statkey=base_spirit_from_equipment v0=33 v1=0 affix="Lady's"
+    MOD E explicit gen=1 id=LocalBaseEvasionRatingAndEnergyShield4 hash32=0xecdd19aa statkey=local_base_evasion_rating v0=75 v1=25 affix="Cherub's"
+    MOD E explicit gen=2 id=ColdResist4 hash32=0x9471364f statkey=base_cold_damage_resistance_% v0=24 v1=0 affix="of the Yeti"
+    base defences armour=176 evasion=0 es=57 ward=0
+    aggregated stats (6): 131=25 142=24 231=-30 356=75 18111=13 19083=33
+
+[3] Weapon1 boxes=2x4 items=0
+  (raw read)
+  ITEM slot=(0,0) size=1x3 stack=0
+    path=Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9
+    base=Mail Breaker | unique/rare name=Morbid Impaler
+    summary valid=1 rarity=2 ilvl=68 reqlvl=48 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=DaggerImplicitBreakArmour1 hash32=0x117b2f39 statkey=local_break_X_armour_with_ambushing_skills v0=403 v1=0 affix=""
+    MOD E explicit gen=1 id=LocalAddedFireDamage7 hash32=0x9463b999 statkey=local_minimum_added_fire_damage v0=37 v1=63 affix="Incinerating"
+    MOD E explicit gen=2 id=Intelligence3 hash32=0x69e3c762 statkey=additional_intelligence v0=14 v1=0 affix="of the Prodigy"
+    MOD E explicit gen=1 id=LocalAddedPhysicalDamage6 hash32=0x682f7bcc statkey=local_minimum_added_physical_damage v0=18 v1=32 affix="Annealed"
+    MOD E explicit gen=2 id=LocalIncreasedAttackSpeed3 hash32=0x826d6f3 statkey=local_attack_speed_+% v0=13 v1=0 affix="of Mastery"
+    MOD E explicit gen=2 id=ManaLeechLocal3 hash32=0xfa311d04 statkey=local_mana_leech_from_physical_damage_permyriad v0=680 v1=0 affix="of the Arid"
+    aggregated stats (8): 33=18 34=32 48=37 49=63 72=13 567=14 2972=680 28291=403
+
+[4] Offhand1 boxes=2x4 items=0
+  (raw read)
+  ITEM slot=(0,0) size=1x3 stack=0
+    path=Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9
+    base=Mail Breaker | unique/rare name=Fate Stinger
+    summary valid=1 rarity=2 ilvl=72 reqlvl=48 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=DaggerImplicitBreakArmour1 hash32=0x117b2f39 statkey=local_break_X_armour_with_ambushing_skills v0=483 v1=0 affix=""
+    MOD E explicit gen=1 id=LocalIncreasedPhysicalDamagePercentAndAccuracyRating4 hash32=0x52f89903 statkey=local_physical_damage_+% v0=43 v1=96 affix="Mercenary's"
+    MOD E explicit gen=1 id=LocalAddedFireDamage7 hash32=0x9463b999 statkey=local_minimum_added_fire_damage v0=39 v1=69 affix="Incinerating"
+    MOD E explicit gen=2 id=LifeGainPerTargetLocal4 hash32=0x29571217 statkey=local_life_gain_per_target v0=5 v1=0 affix="of Nourishment"
+    MOD E explicit gen=2 id=LocalIncreasedAttackSpeed4 hash32=0x949cadcc statkey=local_attack_speed_+% v0=15 v1=0 affix="of Renown"
+    aggregated stats (7): 28=43 48=39 49=69 72=15 561=96 2952=5 28291=483
+
+[5] Helm1 boxes=2x2 items=0
+  (raw read)
+  ITEM slot=(0,0) size=2x2 stack=0
+    path=Metadata/Items/Armours/Helmets/FourHelmetDexInt4
+    base=Veiled Mask | unique/rare name=Atsak's Sight
+    summary valid=1 rarity=3 ilvl=81 reqlvl=30 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD E explicit gen=3 id=UniqueDexterity13 hash32=0xea257b6c statkey=additional_dexterity v0=11 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueIntelligence14 hash32=0x689fecb5 statkey=additional_intelligence v0=17 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueCriticalStrikeChance3 hash32=0xb03ea007 statkey=critical_strike_chance_+% v0=37 v1=0 affix=""
+    MOD E explicit gen=3 id=UniquePoisonOnCrit1 hash32=0xd447e486 statkey=poison_on_ambushing_hit v0=1 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueLocalIncreasedEvasionAndEnergyShield14 hash32=0x41fe5f39 statkey=local_evasion_and_energy_shield_+% v0=149 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueGrantsPoisonCoating1 hash32=0x61b0567e statkey=dummy_stat_display_nothing v0=1 v1=0 affix=""
+    base defences armour=75 evasion=0 es=27 ward=0
+    aggregated stats (6): 452=1 544=37 567=17 570=11 763=149 30157=1
+
+[6] Amulet1 boxes=1x1 items=0
+  (raw read)
+  ITEM slot=(0,0) size=1x1 stack=0
+    path=Metadata/Items/Amulets/FourAmulet9
+    base=Solar Amulet | unique/rare name=Empyrean Collar
+    summary valid=1 rarity=2 ilvl=36 reqlvl=30 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=AmuletImplicitBaseSpirit1 hash32=0xd0c8880d statkey=base_spirit_from_equipment v0=12 v1=0 affix=""
+    MOD E explicit gen=2 id=CriticalMultiplier2 hash32=0xb87b370d statkey=base_critical_strike_multiplier_+ v0=16 v1=0 affix="of Anger"
+    MOD E explicit gen=1 id=IncreasedEvasionRatingPercent2 hash32=0xcc4f1c3b statkey=evasion_rating_+% v0=17 v1=0 affix="Ghost's"
+    MOD E explicit gen=2 id=ChaosResist2 hash32=0x217ebf73 statkey=base_chaos_damage_resistance_% v0=11 v1=0 affix="of Banishment"
+    MOD E explicit gen=2 id=AllAttributes4 hash32=0x5a84ca7c statkey=additional_all_attributes v0=11 v1=0 affix="of the Comet"
+    MOD E explicit gen=1 id=IncreasedLife2 hash32=0x83e4674d statkey=base_maximum_life v0=23 v1=0 affix="Healthy"
+    MOD E explicit gen=1 id=IncreasedEnergyShield3 hash32=0x47f02f9e statkey=base_maximum_energy_shield v0=22 v1=0 affix="Glittering"
+    aggregated stats (7): 96=16 115=17 118=23 129=22 146=11 594=11 19083=12
+
+[7] Ring1 boxes=1x1 items=0
+  (raw read)
+  ITEM slot=(0,0) size=1x1 stack=0
+    path=Metadata/Items/Rings/FourRing9
+    base=Prismatic Ring | unique/rare name=Sorrow Loop
+    summary valid=1 rarity=2 ilvl=53 reqlvl=35 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=RingImplicitAllResistances1 hash32=0x5036d4d9 statkey=base_resist_all_elements_% v0=9 v1=0 affix=""
+    MOD E explicit gen=2 id=FireResist4 hash32=0x42693d07 statkey=base_fire_damage_resistance_% v0=21 v1=0 affix="of the Kiln"
+    MOD E explicit gen=1 id=ItemFoundRarityIncreasePrefix2 hash32=0x5a59cb8d statkey=base_item_found_rarity_+% v0=13 v1=0 affix="Collector's"
+    MOD E explicit gen=1 id=AddedFireDamage3 hash32=0x1cecf302 statkey=attack_minimum_added_fire_damage v0=8 v1=11 affix="Smoking"
+    MOD E explicit gen=2 id=LifeRegeneration6 hash32=0x60e36296 statkey=base_life_regeneration_rate_per_minute v0=741 v1=0 affix="of the Troll"
+    MOD E explicit gen=2 id=ManaLeech3 hash32=0x4895eba9 statkey=base_mana_leech_from_physical_attack_damage_permyriad v0=646 v1=0 affix="of the Arid"
+    MOD E explicit gen=1 id=ColdDamagePercent3 hash32=0x48f01da1 statkey=cold_damage_+% v0=20 v1=0 affix="Alpine"
+    aggregated stats (8): 46=8 47=11 50=20 120=741 137=9 140=21 149=13 2976=646
+
+[8] Ring2 boxes=1x1 items=0
+  (raw read)
+  ITEM slot=(0,0) size=1x1 stack=0
+    path=Metadata/Items/Rings/FourRing5
+    base=Topaz Ring | unique/rare name=Rapture Knot
+    summary valid=1 rarity=2 ilvl=23 reqlvl=16 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=RingImplicitLightningResistance1 hash32=0x18ab7d87 statkey=base_lightning_damage_resistance_% v0=27 v1=0 affix=""
+    MOD E explicit gen=1 id=AddedColdDamage3 hash32=0x60a33fbb statkey=attack_minimum_added_cold_damage v0=6 v1=9 affix="Icy"
+    MOD E explicit gen=1 id=AddedLightningDamage3 hash32=0x4687401b statkey=attack_minimum_added_lightning_damage v0=1 v1=17 affix="Snapping"
+    MOD E explicit gen=2 id=ItemFoundRarityIncrease1 hash32=0xb72d084e statkey=base_item_found_rarity_+% v0=8 v1=0 affix="of Plunder"
+    MOD E explicit gen=2 id=CastSpeedJewellery1 hash32=0xbb47818a statkey=base_cast_speed_+% v0=12 v1=0 affix="of Talent"
+    aggregated stats (7): 53=6 54=9 60=1 61=17 144=27 149=8 215=12
+
+[9] Gloves1 boxes=2x2 items=0
+  (raw read)
+  ITEM slot=(0,0) size=2x2 stack=0
+    path=Metadata/Items/Armours/Gloves/FourGlovesDexInt4
+    base=Buckled Wraps | unique/rare name=Dragon Fist
+    summary valid=1 rarity=2 ilvl=80 reqlvl=45 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD E explicit gen=2 id=ManaLeech3 hash32=0x4895eba9 statkey=base_mana_leech_from_physical_attack_damage_permyriad v0=661 v1=0 affix="of the Arid"
+    MOD E explicit gen=1 id=LocalBaseEvasionRatingAndEnergyShield3 hash32=0x6ef32826 statkey=local_base_evasion_rating v0=58 v1=18 affix="Sylph's"
+    MOD E explicit gen=2 id=ChaosResist1 hash32=0xb8ae702d statkey=base_chaos_damage_resistance_% v0=6 v1=0 affix="of the Lost"
+    MOD E explicit gen=1 id=AddedLightningDamage1 hash32=0xcdc8d01 statkey=attack_minimum_added_lightning_damage v0=1 v1=6 affix="Humming"
+    MOD E explicit gen=2 id=EvasionGrantsDeflection3 hash32=0xd05c808c statkey=base_deflection_rating_%_of_evasion_rating v0=15 v1=0 affix="of Curvation"
+    MOD E explicit gen=1 id=AddedPhysicalDamage4 hash32=0x66511621 statkey=attack_minimum_added_physical_damage v0=5 v1=11 affix="Honed"
+    base defences armour=58 evasion=0 es=19 ward=0
+    aggregated stats (9): 31=5 32=11 60=1 61=6 131=18 146=6 356=58 2976=661 17275=15
+
+[10] Boots1 boxes=2x2 items=0
+  (raw read)
+  ITEM slot=(0,0) size=2x2 stack=0
+    path=Metadata/Items/Armours/Boots/FourBootsDexInt1
+    base=Frayed Shoes | unique/rare name=Nightwalker
+    summary valid=1 rarity=3 ilvl=44 reqlvl=5 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD E explicit gen=3 id=UniqueShadowstepSkill1 hash32=0xf6914358 statkey=unique_shadowstep v0=1 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueMovementVelocity34 hash32=0xf75b14b1 statkey=base_movement_velocity_+% v0=10 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueLocalBaseEvasionRatingAndEnergyShield4 hash32=0x5b05a9d9 statkey=local_base_evasion_rating v0=26 v1=21 affix=""
+    MOD E explicit gen=3 id=UniqueAmbushingDamage1 hash32=0x4ec384e9 statkey=ambushing_skill_damage_+% v0=25 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueMovementSpeedWhileStealth1 hash32=0xd19511c statkey=movement_speed_+%_while_in_stealth v0=10 v1=0 affix=""
+    base defences armour=15 evasion=0 es=10 ward=0
+    aggregated stats (6): 131=21 173=10 356=26 28198=10 28201=25 28445=1
+
+[11] Belt1 boxes=2x1 items=0
+  (raw read)
+  ITEM slot=(0,0) size=2x1 stack=0
+    path=Metadata/Items/Belts/FourBelt2
+    base=Linen Belt | unique/rare name=Midnight Braid
+    summary valid=1 rarity=3 ilvl=44 reqlvl=0 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=BeltImplicitFlaskManaRecovery1 hash32=0xd7c9baa3 statkey=flask_mana_to_recover_+% v0=32 v1=0 affix=""
+    MOD I implicit gen=3 id=BeltImplicitCharmSlots2 hash32=0xaa709d7 statkey=local_charm_slots v0=2 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueIncreasedMana19 hash32=0xcea46d40 statkey=base_maximum_mana v0=44 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueAllResistances9 hash32=0xea27052b statkey=base_resist_all_elements_% v0=11 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueDamageTakenGoesToMana1 hash32=0x9c3dbe17 statkey=damage_taken_goes_to_mana_% v0=50 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueArcaneSurgeOnManaFlask1 hash32=0xca7834fc statkey=gain_arcane_surge_on_mana_flask_use v0=1 v1=0 affix=""
+    aggregated stats (6): 122=44 137=11 392=32 1067=50 19442=2 27321=1
+
+[12] Flask1 boxes=8x2 items=0
+  (raw read)
+  ITEM slot=(1,0) size=1x2 stack=0
+    path=Metadata/Items/Flasks/FourFlaskMana8
+    base=Transcendent Mana Flask | unique/rare name=
+    summary valid=1 rarity=1 ilvl=53 reqlvl=50 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD E explicit gen=2 id=FlaskExtraCharges3_ hash32=0xf6865d33 statkey=local_max_charges_+% v0=40 v1=0 affix="of the Plentiful"
+    MOD E explicit gen=1 id=FlaskIncreasedRecoveryOnLowMana2 hash32=0xcc72cc27 statkey=local_flask_amount_to_recover_+%_when_on_low_mana v0=68 v1=0 affix="Tenacious"
+    aggregated stats (2): 381=40 17504=68
+  (raw read)
+  ITEM slot=(4,0) size=1x1 stack=0
+    path=Metadata/Items/Flasks/FourCharm6
+    base=Stone Charm | unique/rare name=
+    summary valid=1 rarity=1 ilvl=34 reqlvl=25 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=CharmImplicitUseOnStun1 hash32=0xd118dcad statkey=local_flask_use_on_stunned v0=1 v1=0 affix=""
+    MOD E explicit gen=2 id=FlaskExtraCharges3_ hash32=0xf6865d33 statkey=local_max_charges_+% v0=40 v1=0 affix="of the Plentiful"
+    MOD E explicit gen=1 id=CharmGuardWhileActive2 hash32=0x7e64cebf statkey=charm_gain_X_guard_for_duration v0=122 v1=0 affix="Dawnlit"
+    aggregated stats (3): 381=40 19467=1 19878=122
+  (raw read)
+  ITEM slot=(3,0) size=1x1 stack=0
+    path=Metadata/Items/Flasks/FourCharm2
+    base=Staunching Charm | unique/rare name=Sanguis Heroum
+    summary valid=1 rarity=3 ilvl=53 reqlvl=18 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=CharmImplicitUseOnBleed1 hash32=0x26dda992 statkey=local_flask_use_on_affected_by_bleed v0=1 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueFlaskFillChargesPerMinute1 hash32=0x1d97d943 statkey=local_flask_gain_X_charges_every_minute v0=12 v1=0 affix=""
+    MOD E explicit gen=3 id=UniqueCharmCreateConsecratedGround1 hash32=0x726129fc statkey=charm_create_consecrated_ground_when_used v0=1 v1=14 affix=""
+    aggregated stats (5): 13134=1 17889=12 21289=1 21290=14 21291=4000
+  (raw read)
+  ITEM slot=(0,0) size=1x2 stack=0
+    path=Metadata/Items/Flasks/FourFlaskLife7
+    base=Gargantuan Life Flask | unique/rare name=
+    summary valid=1 rarity=1 ilvl=48 reqlvl=40 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD E explicit gen=1 id=FlaskIncreasedRecoveryAmount4 hash32=0x656ae837 statkey=local_flask_amount_to_recover_+% v0=60 v1=0 affix="Abundant"
+    MOD E explicit gen=2 id=FlaskExtraCharges1 hash32=0x932b025 statkey=local_max_charges_+% v0=27 v1=0 affix="of the Wide"
+    aggregated stats (2): 381=27 383=60
+  (raw read)
+  ITEM slot=(2,0) size=1x1 stack=0
+    path=Metadata/Items/Flasks/FourCharm1
+    base=Thawing Charm | unique/rare name=
+    summary valid=1 rarity=1 ilvl=27 reqlvl=20 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=CharmImplicitUseOnFreeze1 hash32=0xaba86d2a statkey=local_flask_use_on_affected_by_freeze v0=1 v1=0 affix=""
+    MOD E explicit gen=1 id=CharmGainLifeOnUse3 hash32=0xdcd8451d statkey=charm_recover_X_life_when_used v0=78 v1=0 affix="Blooming"
+    MOD E explicit gen=2 id=FlaskFillChargesPerMinute1 hash32=0xbc6b5b8e statkey=local_flask_gain_X_charges_every_minute v0=9 v1=0 affix="of the Foliage"
+    aggregated stats (3): 13130=1 17889=9 19876=78
+
+[15] Weapon2 boxes=2x4 items=0
+  (raw read)
+  ITEM slot=(0,0) size=2x2 stack=0
+    path=Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9
+    base=Snare Trap | unique/rare name=Storm Material
+    summary valid=1 rarity=2 ilvl=47 reqlvl=45 identified=1 corrupted=0 crafted=0 mirrored=0 split=0 relic=0
+    MOD I implicit gen=3 id=TrapImplicitDisplayShrapnelTrap1 hash32=0x7a8b73d7 statkey=TrapImplicitDisplayShrapnelTrap1 v0=0 v1=0 affix=""
+    MOD I implicit gen=3 id=TrapImplicitSnare1 hash32=0xa7de87aa statkey=local_apply_snare_on_hit v0=1 v1=0 affix=""
+    MOD E explicit gen=1 id=LocalAddedLightningDamageTwoHand4 hash32=0xd66d9e4f statkey=local_minimum_added_lightning_damage v0=1 v1=59 affix="Crackling"
+    MOD E explicit gen=2 id=LocalIncreasedCriticalStrikeChance1 hash32=0x96b5941d statkey=local_critical_strike_chance_+% v0=11 v1=0 affix="of Menace"
+    MOD E explicit gen=1 id=LocalIncreasedPhysicalDamagePercent3 hash32=0x9f703ffc statkey=local_physical_damage_+% v0=72 v1=0 affix="Wicked"
+    MOD E explicit gen=1 id=LocalIncreasedAccuracy3 hash32=0xaf4d150f statkey=local_accuracy_rating v0=70 v1=0 affix="Focused"
+    aggregated stats (6): 28=72 62=1 63=59 547=11 561=70 28887=1
+
+[16] Offhand2 boxes=2x4 items=0

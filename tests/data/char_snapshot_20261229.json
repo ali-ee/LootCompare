@@ -1,0 +1,1548 @@
+{
+ "ascendancy": 1,
+ "attributes": [
+  [
+   7855,
+   47471
+  ],
+  [
+   11312,
+   176
+  ],
+  [
+   11604,
+   26297
+  ],
+  [
+   16387,
+   14927
+  ],
+  [
+   16705,
+   57022
+  ],
+  [
+   17088,
+   14927
+  ],
+  [
+   22820,
+   59392
+  ],
+  [
+   30762,
+   24890
+  ],
+  [
+   31765,
+   14927
+  ],
+  [
+   51741,
+   26297
+  ],
+  [
+   52660,
+   23584
+  ],
+  [
+   56045,
+   14927
+  ],
+  [
+   57821,
+   57022
+  ],
+  [
+   61196,
+   14927
+  ],
+  [
+   61559,
+   37405
+  ],
+  [
+   61963,
+   53541
+  ],
+  [
+   64768,
+   57480
+  ]
+ ],
+ "classId": 4,
+ "gems": [
+  {
+   "level": 11,
+   "name": "Shroud",
+   "path": "Metadata/Items/Gems/SkillGemShroud",
+   "quality": 0,
+   "supports": [
+    {
+     "level": 1,
+     "name": "Magnified Area II",
+     "path": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Conceal",
+     "path": "Metadata/Items/Gem/SupportGemConceal",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Cooldown Recovery II",
+     "path": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "quality": 0,
+     "supports": []
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "name": "Ethereal Knives",
+   "path": "Metadata/Items/Gems/SkillGemEtherealKnives",
+   "quality": 0,
+   "supports": [
+    {
+     "level": 1,
+     "name": "Chain I",
+     "path": "Metadata/Items/Gems/SupportGemChain",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Brutality II",
+     "path": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "quality": 0,
+     "supports": []
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "name": "Electrocution Trap",
+   "path": "Metadata/Items/Gems/SkillGemElectrocutionTrap",
+   "quality": 0,
+   "supports": [
+    {
+     "level": 1,
+     "name": "Elemental Armament II",
+     "path": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Find Weakness",
+     "path": "Metadata/Items/Gems/SupportGemAmbush",
+     "quality": 0,
+     "supports": []
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "name": "Grim Bargain",
+   "path": "Metadata/Items/Gems/SkillGemGrimBargain",
+   "quality": 0,
+   "supports": [
+    {
+     "level": 1,
+     "name": "Clarity I",
+     "path": "Metadata/Items/Gems/SupportGemClarity",
+     "quality": 0,
+     "supports": []
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "name": "Blade of Night",
+   "path": "Metadata/Items/Gems/SkillGemBladeOfNight",
+   "quality": 10,
+   "supports": [
+    {
+     "level": 1,
+     "name": "Momentum",
+     "path": "Metadata/Items/Gems/SupportGemMomentum",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Brutality II",
+     "path": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Vampirism",
+     "path": "Metadata/Items/Gems/SupportGemVampirism",
+     "quality": 0,
+     "supports": []
+    }
+   ]
+  },
+  {
+   "level": 13,
+   "name": "Eclipse",
+   "path": "Metadata/Items/Gems/SkillGemEclipse",
+   "quality": 10,
+   "supports": [
+    {
+     "level": 1,
+     "name": "Rapid Casting II",
+     "path": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Glorious Carnage",
+     "path": "Metadata/Items/Gems/SupportGemGloriousCarnage",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Reprieve",
+     "path": "Metadata/Items/Gems/SupportGemReprieve",
+     "quality": 0,
+     "supports": []
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "name": "Ghost Dance",
+   "path": "Metadata/Items/Gems/SkillGemGhostDance",
+   "quality": 0,
+   "supports": []
+  },
+  {
+   "level": 12,
+   "name": "Shadow Assault",
+   "path": "Metadata/Items/Gem/SkillGemShadowAssault",
+   "quality": 0,
+   "supports": [
+    {
+     "level": 1,
+     "name": "Crescendo I",
+     "path": "Metadata/Items/Gems/SupportGemCrescendo",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Brutality II",
+     "path": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Behead I",
+     "path": "Metadata/Items/Gems/SupportGemBehead",
+     "quality": 0,
+     "supports": []
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "name": "Shadow Extraction",
+   "path": "Metadata/Items/Gems/SkillGemShadowExtraction",
+   "quality": 0,
+   "supports": [
+    {
+     "level": 1,
+     "name": "Resilient Shades I",
+     "path": "Metadata/Items/Gems/SupportGemResilientShades",
+     "quality": 0,
+     "supports": []
+    },
+    {
+     "level": 1,
+     "name": "Rapid Attacks I",
+     "path": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "quality": 0,
+     "supports": []
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "base": "Scoundrel Jacket",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "StunThreshold2",
+     "v": [
+      13.0,
+      0.0
+     ]
+    },
+    {
+     "id": "ReducedLocalAttributeRequirements4",
+     "v": [
+      -30.0,
+      0.0
+     ]
+    },
+    {
+     "id": "IncreasedSpirit1",
+     "v": [
+      33.0,
+      0.0
+     ]
+    },
+    {
+     "id": "LocalBaseEvasionRatingAndEnergyShield4",
+     "v": [
+      75.0,
+      25.0
+     ]
+    },
+    {
+     "id": "ColdResist4",
+     "v": [
+      24.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 54,
+   "implicits": [],
+   "name": "Apocalypse Coat",
+   "path": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt7",
+   "quality": 20,
+   "rarity": 2,
+   "runes": [
+    "Iron Rune",
+    "Greater Iron Rune"
+   ],
+   "slot": "Body Armour",
+   "sockets": 2
+  },
+  {
+   "base": "Mail Breaker",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "LocalAddedFireDamage7",
+     "v": [
+      37.0,
+      63.0
+     ]
+    },
+    {
+     "id": "Intelligence3",
+     "v": [
+      14.0,
+      0.0
+     ]
+    },
+    {
+     "id": "LocalAddedPhysicalDamage6",
+     "v": [
+      18.0,
+      32.0
+     ]
+    },
+    {
+     "id": "LocalIncreasedAttackSpeed3",
+     "v": [
+      13.0,
+      0.0
+     ]
+    },
+    {
+     "id": "ManaLeechLocal3",
+     "v": [
+      680.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 68,
+   "implicits": [
+    {
+     "id": "DaggerImplicitBreakArmour1",
+     "v": [
+      403.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Morbid Impaler",
+   "path": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+   "quality": 0,
+   "rarity": 2,
+   "runes": [],
+   "slot": "Weapon 1",
+   "sockets": 0
+  },
+  {
+   "base": "Mail Breaker",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+     "v": [
+      43.0,
+      96.0
+     ]
+    },
+    {
+     "id": "LocalAddedFireDamage7",
+     "v": [
+      39.0,
+      69.0
+     ]
+    },
+    {
+     "id": "LifeGainPerTargetLocal4",
+     "v": [
+      5.0,
+      0.0
+     ]
+    },
+    {
+     "id": "LocalIncreasedAttackSpeed4",
+     "v": [
+      15.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 72,
+   "implicits": [
+    {
+     "id": "DaggerImplicitBreakArmour1",
+     "v": [
+      483.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Fate Stinger",
+   "path": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+   "quality": 5,
+   "rarity": 2,
+   "runes": [],
+   "slot": "Weapon 2",
+   "sockets": 0
+  },
+  {
+   "base": "Veiled Mask",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "UniqueDexterity13",
+     "v": [
+      11.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueIntelligence14",
+     "v": [
+      17.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueCriticalStrikeChance3",
+     "v": [
+      37.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniquePoisonOnCrit1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueLocalIncreasedEvasionAndEnergyShield14",
+     "v": [
+      149.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueGrantsPoisonCoating1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 81,
+   "implicits": [],
+   "name": "Atsak's Sight",
+   "path": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+   "quality": 0,
+   "rarity": 3,
+   "runes": [
+    "Greater Desert Rune"
+   ],
+   "slot": "Helmet",
+   "sockets": 1
+  },
+  {
+   "base": "Solar Amulet",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "CriticalMultiplier2",
+     "v": [
+      16.0,
+      0.0
+     ]
+    },
+    {
+     "id": "IncreasedEvasionRatingPercent2",
+     "v": [
+      17.0,
+      0.0
+     ]
+    },
+    {
+     "id": "ChaosResist2",
+     "v": [
+      11.0,
+      0.0
+     ]
+    },
+    {
+     "id": "AllAttributes4",
+     "v": [
+      11.0,
+      0.0
+     ]
+    },
+    {
+     "id": "IncreasedLife2",
+     "v": [
+      23.0,
+      0.0
+     ]
+    },
+    {
+     "id": "IncreasedEnergyShield3",
+     "v": [
+      22.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 36,
+   "implicits": [
+    {
+     "id": "AmuletImplicitBaseSpirit1",
+     "v": [
+      12.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Empyrean Collar",
+   "path": "Metadata/Items/Amulets/FourAmulet9",
+   "quality": 0,
+   "rarity": 2,
+   "runes": [],
+   "slot": "Amulet",
+   "sockets": 0
+  },
+  {
+   "base": "Prismatic Ring",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "FireResist4",
+     "v": [
+      21.0,
+      0.0
+     ]
+    },
+    {
+     "id": "ItemFoundRarityIncreasePrefix2",
+     "v": [
+      13.0,
+      0.0
+     ]
+    },
+    {
+     "id": "AddedFireDamage3",
+     "v": [
+      8.0,
+      11.0
+     ]
+    },
+    {
+     "id": "LifeRegeneration6",
+     "v": [
+      741.0,
+      0.0
+     ]
+    },
+    {
+     "id": "ManaLeech3",
+     "v": [
+      646.0,
+      0.0
+     ]
+    },
+    {
+     "id": "ColdDamagePercent3",
+     "v": [
+      20.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 53,
+   "implicits": [
+    {
+     "id": "RingImplicitAllResistances1",
+     "v": [
+      9.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Sorrow Loop",
+   "path": "Metadata/Items/Rings/FourRing9",
+   "quality": 0,
+   "rarity": 2,
+   "runes": [],
+   "slot": "Ring 1",
+   "sockets": 0
+  },
+  {
+   "base": "Topaz Ring",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "AddedColdDamage3",
+     "v": [
+      6.0,
+      9.0
+     ]
+    },
+    {
+     "id": "AddedLightningDamage3",
+     "v": [
+      1.0,
+      17.0
+     ]
+    },
+    {
+     "id": "ItemFoundRarityIncrease1",
+     "v": [
+      8.0,
+      0.0
+     ]
+    },
+    {
+     "id": "CastSpeedJewellery1",
+     "v": [
+      12.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 23,
+   "implicits": [
+    {
+     "id": "RingImplicitLightningResistance1",
+     "v": [
+      27.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Rapture Knot",
+   "path": "Metadata/Items/Rings/FourRing5",
+   "quality": 0,
+   "rarity": 2,
+   "runes": [],
+   "slot": "Ring 2",
+   "sockets": 0
+  },
+  {
+   "base": "Buckled Wraps",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "ManaLeech3",
+     "v": [
+      661.0,
+      0.0
+     ]
+    },
+    {
+     "id": "LocalBaseEvasionRatingAndEnergyShield3",
+     "v": [
+      58.0,
+      18.0
+     ]
+    },
+    {
+     "id": "ChaosResist1",
+     "v": [
+      6.0,
+      0.0
+     ]
+    },
+    {
+     "id": "AddedLightningDamage1",
+     "v": [
+      1.0,
+      6.0
+     ]
+    },
+    {
+     "id": "EvasionGrantsDeflection3",
+     "v": [
+      15.0,
+      0.0
+     ]
+    },
+    {
+     "id": "AddedPhysicalDamage4",
+     "v": [
+      5.0,
+      11.0
+     ]
+    }
+   ],
+   "ilvl": 80,
+   "implicits": [],
+   "name": "Dragon Fist",
+   "path": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+   "quality": 0,
+   "rarity": 2,
+   "runes": [],
+   "slot": "Gloves",
+   "sockets": 1
+  },
+  {
+   "base": "Frayed Shoes",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "UniqueShadowstepSkill1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueMovementVelocity34",
+     "v": [
+      10.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueLocalBaseEvasionRatingAndEnergyShield4",
+     "v": [
+      26.0,
+      21.0
+     ]
+    },
+    {
+     "id": "UniqueAmbushingDamage1",
+     "v": [
+      25.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueMovementSpeedWhileStealth1",
+     "v": [
+      10.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 44,
+   "implicits": [],
+   "name": "Nightwalker",
+   "path": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+   "quality": 0,
+   "rarity": 3,
+   "runes": [],
+   "slot": "Boots",
+   "sockets": 0
+  },
+  {
+   "base": "Linen Belt",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "UniqueIncreasedMana19",
+     "v": [
+      44.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueAllResistances9",
+     "v": [
+      11.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueDamageTakenGoesToMana1",
+     "v": [
+      50.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueArcaneSurgeOnManaFlask1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 44,
+   "implicits": [
+    {
+     "id": "BeltImplicitFlaskManaRecovery1",
+     "v": [
+      32.0,
+      0.0
+     ]
+    },
+    {
+     "id": "BeltImplicitCharmSlots2",
+     "v": [
+      2.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Midnight Braid",
+   "path": "Metadata/Items/Belts/FourBelt2",
+   "quality": 0,
+   "rarity": 3,
+   "runes": [],
+   "slot": "Belt",
+   "sockets": 0
+  },
+  {
+   "base": "Snare Trap",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "LocalAddedLightningDamageTwoHand4",
+     "v": [
+      1.0,
+      59.0
+     ]
+    },
+    {
+     "id": "LocalIncreasedCriticalStrikeChance1",
+     "v": [
+      11.0,
+      0.0
+     ]
+    },
+    {
+     "id": "LocalIncreasedPhysicalDamagePercent3",
+     "v": [
+      72.0,
+      0.0
+     ]
+    },
+    {
+     "id": "LocalIncreasedAccuracy3",
+     "v": [
+      70.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 47,
+   "implicits": [
+    {
+     "id": "TrapImplicitDisplayShrapnelTrap1",
+     "v": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "id": "TrapImplicitSnare1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Storm Material",
+   "path": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
+   "quality": 0,
+   "rarity": 2,
+   "runes": [],
+   "slot": "Weapon 1 Swap",
+   "sockets": 1
+  },
+  {
+   "base": "Gargantuan Life Flask",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "FlaskIncreasedRecoveryAmount4",
+     "v": [
+      60.0,
+      0.0
+     ]
+    },
+    {
+     "id": "FlaskExtraCharges1",
+     "v": [
+      27.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 48,
+   "implicits": [],
+   "name": "",
+   "path": "Metadata/Items/Flasks/FourFlaskLife7",
+   "quality": 0,
+   "rarity": 1,
+   "runes": [],
+   "slot": "Flask 1",
+   "sockets": 0
+  },
+  {
+   "base": "Transcendent Mana Flask",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "FlaskExtraCharges3_",
+     "v": [
+      40.0,
+      0.0
+     ]
+    },
+    {
+     "id": "FlaskIncreasedRecoveryOnLowMana2",
+     "v": [
+      68.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 53,
+   "implicits": [],
+   "name": "",
+   "path": "Metadata/Items/Flasks/FourFlaskMana8",
+   "quality": 0,
+   "rarity": 1,
+   "runes": [],
+   "slot": "Flask 2",
+   "sockets": 0
+  },
+  {
+   "base": "Thawing Charm",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "CharmGainLifeOnUse3",
+     "v": [
+      78.0,
+      0.0
+     ]
+    },
+    {
+     "id": "FlaskFillChargesPerMinute1",
+     "v": [
+      9.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 27,
+   "implicits": [
+    {
+     "id": "CharmImplicitUseOnFreeze1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "",
+   "path": "Metadata/Items/Flasks/FourCharm1",
+   "quality": 0,
+   "rarity": 1,
+   "runes": [],
+   "slot": "Charm 1",
+   "sockets": 0
+  },
+  {
+   "base": "Staunching Charm",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "UniqueFlaskFillChargesPerMinute1",
+     "v": [
+      12.0,
+      0.0
+     ]
+    },
+    {
+     "id": "UniqueCharmCreateConsecratedGround1",
+     "v": [
+      1.0,
+      14.0
+     ]
+    }
+   ],
+   "ilvl": 53,
+   "implicits": [
+    {
+     "id": "CharmImplicitUseOnBleed1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "Sanguis Heroum",
+   "path": "Metadata/Items/Flasks/FourCharm2",
+   "quality": 0,
+   "rarity": 3,
+   "runes": [],
+   "slot": "Charm 2",
+   "sockets": 0
+  },
+  {
+   "base": "Stone Charm",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "FlaskExtraCharges3_",
+     "v": [
+      40.0,
+      0.0
+     ]
+    },
+    {
+     "id": "CharmGuardWhileActive2",
+     "v": [
+      122.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 34,
+   "implicits": [
+    {
+     "id": "CharmImplicitUseOnStun1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "name": "",
+   "path": "Metadata/Items/Flasks/FourCharm6",
+   "quality": 0,
+   "rarity": 1,
+   "runes": [],
+   "slot": "Charm 3",
+   "sockets": 0
+  },
+  {
+   "base": "Prospero's Coin",
+   "corrupted": true,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "AssassinCoinPrefixDamageVsRareOrUnique1",
+     "v": [
+      24.0,
+      0.0
+     ]
+    },
+    {
+     "id": "AssassinCoinMuliplyingSquallsColdLimit1",
+     "v": [
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 48,
+   "implicits": [],
+   "name": "",
+   "path": "Metadata/Items/AssassinCoins/AssassinCoin1",
+   "quality": 0,
+   "rarity": 1,
+   "runes": [],
+   "slot": "Coin 1",
+   "sockets": 0
+  },
+  {
+   "base": "Prospero's Coin",
+   "corrupted": true,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "AssassinCoinPrefixAttackDamage1",
+     "v": [
+      16.0,
+      0.0
+     ]
+    },
+    {
+     "id": "AssassinCoinBackStabs1",
+     "v": [
+      48.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 22,
+   "implicits": [],
+   "name": "",
+   "path": "Metadata/Items/AssassinCoins/AssassinCoin1",
+   "quality": 0,
+   "rarity": 1,
+   "runes": [],
+   "slot": "Coin 2",
+   "sockets": 0
+  },
+  {
+   "base": "Emerald",
+   "corrupted": false,
+   "enchants": [],
+   "explicits": [
+    {
+     "id": "JewelElementalDamage",
+     "v": [
+      9.0,
+      0.0
+     ]
+    },
+    {
+     "id": "JewelCriticalDamage",
+     "v": [
+      13.0,
+      0.0
+     ]
+    },
+    {
+     "id": "JewelMarkCastSpeed",
+     "v": [
+      10.0,
+      0.0
+     ]
+    }
+   ],
+   "ilvl": 23,
+   "implicits": [],
+   "jewelIndex": 52,
+   "name": "Oblivion Heart",
+   "path": "Metadata/Items/Jewels/JewelDex",
+   "quality": 0,
+   "rarity": 2,
+   "runes": [],
+   "sockets": 0
+  }
+ ],
+ "jewelSockets": [
+  25809
+ ],
+ "level": 55,
+ "mainSkill": "MeleeDaggerDaggerPlayer",
+ "nodes": [
+  [
+   162,
+   0
+  ],
+  [
+   535,
+   0
+  ],
+  [
+   1053,
+   0
+  ],
+  [
+   1420,
+   0
+  ],
+  [
+   4346,
+   0
+  ],
+  [
+   4519,
+   0
+  ],
+  [
+   7054,
+   0
+  ],
+  [
+   7576,
+   0
+  ],
+  [
+   7855,
+   0
+  ],
+  [
+   9654,
+   0
+  ],
+  [
+   9782,
+   0
+  ],
+  [
+   10364,
+   0
+  ],
+  [
+   11252,
+   0
+  ],
+  [
+   11312,
+   0
+  ],
+  [
+   11604,
+   0
+  ],
+  [
+   11836,
+   0
+  ],
+  [
+   11871,
+   0
+  ],
+  [
+   12925,
+   0
+  ],
+  [
+   13724,
+   0
+  ],
+  [
+   14354,
+   0
+  ],
+  [
+   15975,
+   0
+  ],
+  [
+   16387,
+   0
+  ],
+  [
+   16705,
+   0
+  ],
+  [
+   17088,
+   0
+  ],
+  [
+   17386,
+   0
+  ],
+  [
+   20677,
+   0
+  ],
+  [
+   21142,
+   0
+  ],
+  [
+   21336,
+   0
+  ],
+  [
+   22820,
+   0
+  ],
+  [
+   25070,
+   0
+  ],
+  [
+   25344,
+   0
+  ],
+  [
+   25361,
+   0
+  ],
+  [
+   25809,
+   0
+  ],
+  [
+   25971,
+   0
+  ],
+  [
+   26034,
+   0
+  ],
+  [
+   27910,
+   0
+  ],
+  [
+   28021,
+   0
+  ],
+  [
+   30762,
+   0
+  ],
+  [
+   31765,
+   0
+  ],
+  [
+   32545,
+   0
+  ],
+  [
+   32721,
+   0
+  ],
+  [
+   32903,
+   0
+  ],
+  [
+   33866,
+   0
+  ],
+  [
+   34233,
+   0
+  ],
+  [
+   34324,
+   0
+  ],
+  [
+   34570,
+   0
+  ],
+  [
+   34621,
+   0
+  ],
+  [
+   36479,
+   0
+  ],
+  [
+   36778,
+   0
+  ],
+  [
+   36931,
+   0
+  ],
+  [
+   37250,
+   0
+  ],
+  [
+   37691,
+   0
+  ],
+  [
+   38541,
+   0
+  ],
+  [
+   38676,
+   0
+  ],
+  [
+   42750,
+   0
+  ],
+  [
+   42805,
+   0
+  ],
+  [
+   42857,
+   0
+  ],
+  [
+   43404,
+   0
+  ],
+  [
+   46213,
+   0
+  ],
+  [
+   47009,
+   0
+  ],
+  [
+   47569,
+   0
+  ],
+  [
+   48198,
+   0
+  ],
+  [
+   49123,
+   0
+  ],
+  [
+   49220,
+   0
+  ],
+  [
+   49308,
+   0
+  ],
+  [
+   50587,
+   0
+  ],
+  [
+   50635,
+   0
+  ],
+  [
+   51741,
+   0
+  ],
+  [
+   52660,
+   0
+  ],
+  [
+   52695,
+   0
+  ],
+  [
+   53471,
+   0
+  ],
+  [
+   53938,
+   0
+  ],
+  [
+   55829,
+   0
+  ],
+  [
+   56045,
+   0
+  ],
+  [
+   56453,
+   0
+  ],
+  [
+   56838,
+   0
+  ],
+  [
+   57230,
+   0
+  ],
+  [
+   57821,
+   0
+  ],
+  [
+   60138,
+   0
+  ],
+  [
+   60184,
+   0
+  ],
+  [
+   61196,
+   0
+  ],
+  [
+   61559,
+   0
+  ],
+  [
+   61601,
+   0
+  ],
+  [
+   61963,
+   0
+  ],
+  [
+   62984,
+   0
+  ],
+  [
+   63064,
+   0
+  ],
+  [
+   64768,
+   0
+  ],
+  [
+   65437,
+   0
+  ]
+ ]
+}
